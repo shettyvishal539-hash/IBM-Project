@@ -1,0 +1,39 @@
+<!-- home.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | IBM Nearest Place Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Welcome to IBM Nearest Place Finder</h1>
+    <p>This chatbot helps you find the nearest places using IBM Watson services.</p>
+
+    <nav>
+        <a href="index.html">Logout</a> |
+        <a href="about.html">About</a> | 
+        <a href="textToSpeach.html">Text To Speach</a> | 
+        <a href="sentimentAnalysis.html">Give Feedback</a>
+    </nav>
+
+    <section>
+        <h2>Start Chat</h2>
+        <p>Click the button below to start the chatbot.</p>
+    </section>
+</body>
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "8f6e6ccf-51f7-4d97-b679-04b23dd88af6", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "24cf80cd-8a63-469d-aeb3-e658fbeaad11", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</script>
+</html>
